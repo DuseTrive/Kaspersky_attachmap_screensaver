@@ -1,0 +1,4 @@
+# Windows / editor
+Thumbs.db
+.vscode/
+*.log
